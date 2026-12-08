@@ -1,0 +1,10 @@
+# Environment files (never commit private .env files)
+.env
+.env.*
+!.env.example
+
+# Build & IDE artifacts
+backend/target/
+frontend/.next/
+frontend/node_modules/
+.DS_Store
